@@ -1,0 +1,12 @@
+{
+    "name": "webgriffe/phpcs-dist",
+    "description": "PHP_CodeSniffer phar distribution for Webgriffe projects",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1"
+    },
+    "bin": [
+        "phpcs",
+        "phpcbf"
+    ]
+}
